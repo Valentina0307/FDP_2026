@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="new.css">
+  <link rel="stylesheet" href="tiku.js">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <nav>
+      <h1>My Portfolio</h1>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- About Section -->
+  <section id="about">
+    <h2>About Me</h2>
+    <p>Hello! I'm Valentina, a passionate IT student exploring programming, databases, and web development. This portfolio showcases my skills and projects.</p>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="project-card">
+      <h3>Project 1</h3>
+      <p>A ticket booking system built with Python and SQL.</p>
+    </div>
+    <div class="project-card">
+      <h3>Project 2</h3>
+      <p>Digital circuit simulation using CircuitVerse.</p>
+    </div>
+    <div class="project-card">
+      <h3>Project 3</h3>
+      <p>Django backend with JWT authentication.</p>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <h2>Contact</h2>
+    <form id="contactForm">
+      <input type="text" id="name" placeholder="Your Name" required>
+      <input type="email" id="email" placeholder="Your Email" required>
+      <textarea id="message" placeholder="Your Message" required></textarea>
+      <button type="submit">Send</button>
+    </form>
+    <p id="formMessage"></p>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 My Portfolio</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
